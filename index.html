@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AURA — A luxury perfume house crafting rare, hand-selected fragrances that tell stories of desire, elegance, and timeless beauty." />
+  <title>AURA — Luxury Fragrances</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-aura">AURA</span>
+        <span class="logo-sub">PARFUMS</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#collection" class="nav-link">Collection</a></li>
+        <li><a href="#about" class="nav-link">Maison</a></li>
+        <li><a href="#scent" class="nav-link">Scentology</a></li>
+        <li><a href="#testimonials" class="nav-link">Stories</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6L18 2z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Selection</h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <p>Your cart is empty.<br/>Discover our collection.</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn-primary btn-full">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="AURA Luxury Perfume" class="hero-img" id="heroImg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">The Art of Scent</p>
+      <h1 class="hero-title reveal-up delay-1">
+        Wear Your<br /><em>Invisible</em> Crown
+      </h1>
+      <p class="hero-subtitle reveal-up delay-2">
+        Crafted from the world's rarest botanicals. Each bottle holds a story — what will yours be?
+      </p>
+      <div class="hero-ctas reveal-up delay-3">
+        <a href="#collection" class="btn-primary">Explore Collection</a>
+        <a href="#about" class="btn-ghost">Our Maison</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item reveal-up">
+        <span class="stat-number" data-target="87">0</span><span>+</span>
+        <p>Rare Ingredients</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-up delay-1">
+        <span class="stat-number" data-target="24">0</span><span>K+</span>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-up delay-2">
+        <span class="stat-number" data-target="15">0</span><span></span>
+        <p>Signature Scents</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-up delay-3">
+        <span class="stat-number" data-target="12">0</span><span></span>
+        <p>Years of Mastery</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection Section -->
+  <section class="collection" id="collection">
+    <div class="section-header reveal-up">
+      <p class="section-eyebrow">The Collection</p>
+      <h2 class="section-title">Signature Creations</h2>
+      <p class="section-subtitle">Each fragrance is a journey — an intimate dialogue between the wearer and the world.</p>
+    </div>
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <article class="product-card reveal-up" data-name="Noir Absolu" data-price="295">
+        <div class="product-image-wrap">
+          <img src="images/product1.png" alt="Noir Absolu perfume" class="product-img" />
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Noir Absolu" data-price="295" id="add-noir">Add to Cart</button>
+          </div>
+          <span class="product-badge">Bestseller</span>
+        </div>
+        <div class="product-info">
+          <div class="product-notes">
+            <span class="note">Black Oud</span>
+            <span class="note">Cedarwood</span>
+            <span class="note">Amber</span>
+          </div>
+          <h3 class="product-name">Noir Absolu</h3>
+          <p class="product-desc">A deep, meditative darkness. The scent of secrets kept and stories that unfold only at midnight.</p>
+          <div class="product-footer">
+            <span class="product-price">$295</span>
+            <div class="product-stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card reveal-up delay-1" data-name="Rose Éternelle" data-price="265">
+        <div class="product-image-wrap">
+          <img src="images/product2.png" alt="Rose Éternelle perfume" class="product-img" />
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Rose Éternelle" data-price="265" id="add-rose">Add to Cart</button>
+          </div>
+          <span class="product-badge new-badge">New</span>
+        </div>
+        <div class="product-info">
+          <div class="product-notes">
+            <span class="note">Bulgarian Rose</span>
+            <span class="note">Lychee</span>
+            <span class="note">Musk</span>
+          </div>
+          <h3 class="product-name">Rose Éternelle</h3>
+          <p class="product-desc">The eternal rose, suspended in bloom. A timeless femininity that lingers like a cherished memory.</p>
+          <div class="product-footer">
+            <span class="product-price">$265</span>
+            <div class="product-stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card reveal-up delay-2" data-name="Oud Mystère" data-price="345">
+        <div class="product-image-wrap">
+          <img src="images/product3.png" alt="Oud Mystère perfume" class="product-img" />
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Oud Mystère" data-price="345" id="add-oud">Add to Cart</button>
+          </div>
+          <span class="product-badge limited-badge">Limited</span>
+        </div>
+        <div class="product-info">
+          <div class="product-notes">
+            <span class="note">Agarwood</span>
+            <span class="note">Saffron</span>
+            <span class="note">Vetiver</span>
+          </div>
+          <h3 class="product-name">Oud Mystère</h3>
+          <p class="product-desc">From the ancient forests of Cambodia. A rare, precious resin that speaks of royal rituals and sacred desire.</p>
+          <div class="product-footer">
+            <span class="product-price">$345</span>
+            <div class="product-stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-image-frame">
+          <img src="images/hero.png" alt="Perfume atelier" class="about-img" />
+          <div class="about-frame-decor"></div>
+        </div>
+        <div class="about-accent-card">
+          <p class="accent-year">Est.</p>
+          <p class="accent-num">2012</p>
+          <p class="accent-loc">Grasse, France</p>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <p class="section-eyebrow">Our Maison</p>
+        <h2 class="section-title">Perfumery<br />as <em>Philosophy</em></h2>
+        <p class="about-text">Founded in the perfume capital of the world, Grasse, AURA is not merely a fragrance house — it is a philosophy. We believe that scent is the most intimate form of expression; it bypasses reason and speaks directly to the soul.</p>
+        <p class="about-text">Our master perfumers source only the finest raw materials — Turkish rose absolute, Laotian oud, Madagascan vanilla — aging each composition in glass vaults until perfection is achieved.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">✦</div>
+            <h4>Rare Ingredients</h4>
+            <p>Sourced from 23 countries across 5 continents</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">✦</div>
+            <h4>Handcrafted</h4>
+            <p>Every bottle signed by our master parfumeur</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">✦</div>
+            <h4>Sustainable</h4>
+            <p>Ethically sourced, carbon-neutral since 2020</p>
+          </div>
+        </div>
+        <a href="#collection" class="btn-primary">Discover Our Scents</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scent Profile Section -->
+  <section class="scent-profile" id="scent">
+    <div class="section-header reveal-up">
+      <p class="section-eyebrow">The Science of Scent</p>
+      <h2 class="section-title">Scentology</h2>
+      <p class="section-subtitle">Every great fragrance is a symphony in three acts. Explore the notes that compose our masterpieces.</p>
+    </div>
+    <div class="scent-selector">
+      <button class="scent-tab active" data-perfume="noir" id="tab-noir">Noir Absolu</button>
+      <button class="scent-tab" data-perfume="rose" id="tab-rose">Rose Éternelle</button>
+      <button class="scent-tab" data-perfume="oud" id="tab-oud">Oud Mystère</button>
+    </div>
+    <div class="scent-pyramid reveal-up" id="scentPyramid">
+      <div class="pyramid-tier top-notes">
+        <div class="tier-label">
+          <span class="tier-name">Top Notes</span>
+          <span class="tier-desc">First impression · 0–30 min</span>
+        </div>
+        <div class="tier-notes" id="topNotes">
+          <span class="tier-note">Bergamot</span>
+          <span class="tier-note">Black Pepper</span>
+          <span class="tier-note">Cardamom</span>
+        </div>
+      </div>
+      <div class="pyramid-tier heart-notes">
+        <div class="tier-label">
+          <span class="tier-name">Heart Notes</span>
+          <span class="tier-desc">The soul · 30 min–4 hrs</span>
+        </div>
+        <div class="tier-notes" id="heartNotes">
+          <span class="tier-note">Black Oud</span>
+          <span class="tier-note">Cedarwood</span>
+          <span class="tier-note">Dark Rose</span>
+        </div>
+      </div>
+      <div class="pyramid-tier base-notes">
+        <div class="tier-label">
+          <span class="tier-name">Base Notes</span>
+          <span class="tier-desc">The memory · 4+ hrs</span>
+        </div>
+        <div class="tier-notes" id="baseNotes">
+          <span class="tier-note">Amber</span>
+          <span class="tier-note">Musk</span>
+          <span class="tier-note">Vanilla</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header reveal-up">
+      <p class="section-eyebrow">Stories</p>
+      <h2 class="section-title">What They Say</h2>
+    </div>
+    <div class="testimonials-track-wrap">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Noir Absolu stopped me in my tracks the first time I caught its scent on my friend's wrist. I've been wearing it for two years — it's become my second skin."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <p class="author-name">Sophia Laurent</p>
+              <p class="author-role">Creative Director, Paris</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Rose Éternelle is the most beautiful rose fragrance I've ever encountered. It's not just a scent — it's an emotion. I receive compliments every single day."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <p class="author-name">Amara Osei</p>
+              <p class="author-role">Fashion Editor, London</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Oud Mystère is unlike anything I've ever experienced. The longevity is extraordinary — 12+ hours on my skin. This is true luxury perfumery."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">K</div>
+            <div>
+              <p class="author-name">Khalid Al-Rashid</p>
+              <p class="author-role">Art Collector, Dubai</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"AURA has completely ruined other fragrances for me. The quality of ingredients is palpable from the first spray. Worth every penny — and more."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <p class="author-name">Marina Petrova</p>
+              <p class="author-role">Lifestyle Influencer, Milan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-controls">
+      <button class="t-control" id="tPrev" aria-label="Previous">&#8592;</button>
+      <div class="t-dots" id="tDots"></div>
+      <button class="t-control" id="tNext" aria-label="Next">&#8594;</button>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter">
+    <div class="newsletter-content reveal-up">
+      <p class="section-eyebrow">Join the House</p>
+      <h2 class="newsletter-title">Enter the World of AURA</h2>
+      <p class="newsletter-sub">Be the first to discover new creations, receive exclusive offers, and gain access to private launches.</p>
+      <form class="newsletter-form" id="newsletterForm" novalidate>
+        <div class="form-group">
+          <input type="email" id="emailInput" class="newsletter-input" placeholder="Your email address" autocomplete="email" />
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </div>
+        <p class="form-error" id="formError"></p>
+      </form>
+      <p class="newsletter-privacy">We respect your privacy. No spam, ever.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-aura">AURA</span>
+          <span class="logo-sub">PARFUMS</span>
+        </div>
+        <p class="footer-tagline">The invisible art of extraordinary living.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 00-3.6 19.3c0-.8.1-2 .3-2.9l1.7-7.2s-.4-.9-.4-2.2c0-2 1.2-3.5 2.7-3.5 1.3 0 1.9 1 1.9 2.1 0 1.3-.8 3.2-1.2 5-.4 1.5.7 2.7 2.1 2.7 2.6 0 4.3-3.3 4.3-7.3 0-3-2-5.3-5.6-5.3a6.3 6.3 0 00-6.6 6.4c0 1.2.4 2 .9 2.6a.4.4 0 01.1.4l-.3 1.3c-.1.3-.3.4-.6.3C6.2 13.8 5 11.8 5 9.5 5 5.8 8.1 2 13 2c4.4 0 7 3.2 7 6.7 0 4.6-2.5 8-6.1 8-1.2 0-2.4-.7-2.8-1.4l-.8 3c-.3 1-1 2.3-1.5 3A10 10 0 0022 12 10 10 0 0012 2z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Collection</h4>
+        <ul>
+          <li><a href="#collection">Noir Absolu</a></li>
+          <li><a href="#collection">Rose Éternelle</a></li>
+          <li><a href="#collection">Oud Mystère</a></li>
+          <li><a href="#collection">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Maison</h4>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#scent">Scentology</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AURA Parfums. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
